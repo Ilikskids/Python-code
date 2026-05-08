@@ -1,0 +1,9 @@
+procedure linearSearch(list, target)
+    n=length of list
+    for i from 0 to n-1
+        if list[i]==target
+            return i //return index where found
+        end if
+    end for
+    return -1
+end procedure

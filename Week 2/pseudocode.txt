@@ -1,0 +1,30 @@
+MAIN
+    Call get_letter_label
+    Store result in label
+    Call create_letter_message
+    Store result in message
+    Call print_letter with label and message
+END MAIN
+
+
+
+FUNCTION get_letter_label()
+    Read title, first name, last name
+    Read house/unit number and street name
+    Read suburb and postcode (0–9999)
+    Format and return letter label
+END FUNCTION
+
+
+FUNCTION create_letter_message()
+    Read message subject
+    Read message content
+    Format and return message with "RE:"
+END FUNCTION
+
+
+PROCEDURE print_letter(label, message)
+    Print label
+    Print blank line
+    Print message
+END PROCEDURE
